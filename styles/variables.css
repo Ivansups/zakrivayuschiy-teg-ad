@@ -1,1 +1,11 @@
-/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+/* Переменные страницы */
+:root {
+  --accent: #ff0066;
+  --accent-2: #00c2ff;
+  --text: #ffffff;
+  --bg: #1a1a1a;
+  --card-bg: #2a2a2a;
+  --border: 2px solid #ffffff;
+  --font-main: 'Inter', system-ui, sans-serif;
+  --font-accent: 'PressStart2P', monospace;
+}
