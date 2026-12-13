@@ -132,9 +132,6 @@ opacity: 0.7;
 .card:nth-child(7) .card__image {
   filter: saturate(2.2) contrast(1.1);
 }
-.header__title {
-  font-variation-settings: "wght" 785;
-}
 @supports (-webkit-text-stroke: 1px currentColor) {
   .header__title {
     -webkit-text-stroke: 1px currentColor;
