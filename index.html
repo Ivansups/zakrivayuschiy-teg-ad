@@ -99,11 +99,34 @@
     <button class="card__like-button button"><span class="button__text">Like</span></button>
   </div>
 </article>
+      <article class="card">
+  <h2 class="card__title">Пункт 1</h2>
+  <div class="card__image-wrap">
+    <img class="card__image" src="./images/1.jpg" alt="Карточка 1" loading="lazy">
+    <span class="card__label">Ivan Klimov</span>
+  </div>
+  <p class="card__text">Описание карточки номер 1. Здесь текст в стиле «закрывающего тега».</p>
+  <div class="card__footer">
+    <button class="card__icon-button" aria-label="Нравится">
+      <svg class="like-icon" width="38" height="34" viewBox="0 0 38 34" aria-hidden="true"><path class="heart" d="M19 32C19 32 3 22 3 11.5A8.5 8.5 0 0 1 19 6a8.5 8.5 0 0 1 16 5.5C35 22 19 32 19 32Z"/></svg>
+    </button>
+    <button class="card__like-button button"><span class="button__text">Like</span></button>
+  </div>
+</article>
       </section>
       <button class="save-button button" type="button"><span class="button__text">Сохранить на&nbsp;память</span></button>
     </main>
     <footer class="footer"><p class="footer__text">Проектная работа «Закрывающий тег»</p></footer>
-    <dialog class="dialog"></dialog>
+    <dialog class="dialog">
+      <p class="dialog__text">Работа сохранена на память</p>
+      <button class="dialog__close button" type="button"><span class="button__text">Закрыть</span></button>
+    </dialog>
     <script src="./scripts/like.js"></script>
+    <script>
+      const saveButton = document.querySelector('.save-button');
+      const dialog = document.querySelector('.dialog');
+      saveButton.addEventListener('click', () => dialog.classList.add('opened'));
+      dialog.querySelector('.dialog__close').addEventListener('click', () => dialog.classList.remove('opened'));
+    </script>
   </body>
 </html>
